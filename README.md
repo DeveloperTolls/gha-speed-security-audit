@@ -9,7 +9,7 @@ An AI agent skill, and a standalone script, that reads your GitHub Actions workf
 ## Try it
 
 ```bash
-git clone https://github.com/c0dewars/gha-speed-security-audit.git
+git clone https://github.com/DeveloperTolls/gha-speed-security-audit.git
 python3 gha-speed-security-audit/scripts/audit_workflows.py --path /path/to/your/repo
 ```
 
@@ -30,7 +30,7 @@ This is part of the report for the deliberately broken workflow in [`tests/fixtu
 For Claude Code, clone it into your skills folder:
 
 ```bash
-git clone https://github.com/c0dewars/gha-speed-security-audit.git ~/.claude/skills/gha-speed-security-audit
+git clone https://github.com/DeveloperTolls/gha-speed-security-audit.git ~/.claude/skills/gha-speed-security-audit
 ```
 
 Then ask, for example, "Audit our GitHub Actions workflows for security risks and slow builds." You get a scorecard, a findings table and a patch plan, and the agent waits for your approval before changing anything.
@@ -65,7 +65,7 @@ python3 -B tests/test_scripts.py
 
 ## Contributing
 
-Found a false positive or a missed case? [Open an issue](https://github.com/c0dewars/gha-speed-security-audit/issues/new/choose), or see [CONTRIBUTING.md](CONTRIBUTING.md). For a vulnerability in the script itself, follow [SECURITY.md](SECURITY.md).
+Found a false positive or a missed case? [Open an issue](https://github.com/DeveloperTolls/gha-speed-security-audit/issues/new/choose), or see [CONTRIBUTING.md](CONTRIBUTING.md). For a vulnerability in the script itself, follow [SECURITY.md](SECURITY.md).
 
 ## License
 
