@@ -4,8 +4,8 @@ on:
   push:
     branches: [main]
     paths-ignore: ['**.md']
+  # No path filter here: `test` is a required check, and a skipped one blocks the PR.
   pull_request:
-    paths-ignore: ['**.md']
 
 permissions:
   contents: read

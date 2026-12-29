@@ -63,6 +63,10 @@ The [rule catalog](references/rule-catalog.md) has every trigger, fix and scorin
 python3 -B tests/test_scripts.py
 ```
 
+## Contributing
+
+Found a false positive or a missed case? [Open an issue](https://github.com/c0dewars/gha-speed-security-audit/issues/new/choose), or see [CONTRIBUTING.md](CONTRIBUTING.md). For a vulnerability in the script itself, follow [SECURITY.md](SECURITY.md).
+
 ## License
 
 [MIT](LICENSE). Built by [Bruno Garcia](https://github.com/c0dewars), who also sells [other DevOps audit skills](https://brunogrove48.gumroad.com/).
