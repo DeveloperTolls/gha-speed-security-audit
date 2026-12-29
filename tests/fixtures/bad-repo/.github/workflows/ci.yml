@@ -1,0 +1,43 @@
+name: Insecure Slow CI Fixture
+
+on:
+  push:
+    branches: [main]
+  pull_request_target:
+
+permissions: write-all
+
+env:
+  DEPLOY_API_SECRET: "fake-demo-placeholder-not-real"
+
+jobs:
+  lint-docs:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-node@main
+        with:
+          node-version: 20
+      - name: Install and lint
+        run: |
+          npm install
+          npm run lint
+
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Announce PR
+        run: echo "Running checks for ${{ github.event.pull_request.title }}"
+      - name: Run tests
+        run: |
+          npm ci
+          npm test
+      - name: Build container
+        run: docker build -t example/app:latest .
