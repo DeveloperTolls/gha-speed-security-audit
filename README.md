@@ -44,7 +44,7 @@ Then ask, for example, "Audit our GitHub Actions workflows for security risks an
 | Actions not pinned to a full commit SHA | Jobs without `timeout-minutes` |
 | Missing or overly broad `permissions:` | Unneeded full-history clones and missing path filters |
 | Hardcoded secrets | Docker builds without a layer cache |
-| OS | macOS, Windows or large runners used for light jobs |
+| | macOS, Windows or large runners used for light jobs |
 
 Recent `actions/checkout` releases [block the common fork checkouts](https://blog.github.com/changelog/2026-06-18-safer-pull_request_target-defaults-for-github-actions-checkout/), but not `gh pr checkout` or `git` commands in a `run:` step. This audit reports those too.
 
